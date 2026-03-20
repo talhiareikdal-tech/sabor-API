@@ -1,0 +1,17 @@
+{
+
+    "perfil":{
+        "nome":"talhia",
+        "idadde":"15"
+    },
+    "endereço":{
+        "rua":"A",
+        "bairro":"ab",
+        "cep":"092938320"
+    },
+    "escolaridade":{
+        "escola":"otalipio",
+        "curso":"ds",
+        "conclusao":"2027"
+    }
+}
